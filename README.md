@@ -2,13 +2,11 @@
 
 一个专为火锅爱好者设计的极简、直观的食材捞取时间管理工具 —— **微信小程序版本**。
 
-> 📌 **本分支说明**：本仓库 `main` 分支保留原生 APP（Flutter）版本代码；本分支
-> （`claude/wechat-miniprogram-repo-22cs9w`）是为上架微信小程序而移植的独立版本。
-> 待创建 `HotPotTimer-miniprogram` 仓库后，可将本分支直接推送过去作为新仓库的 `main`：
->
-> ```bash
-> git push git@github.com:bitupbitwin/HotPotTimer-miniprogram.git claude/wechat-miniprogram-repo-22cs9w:main
-> ```
+> 📌 **仓库说明**：火锅捞捞以原生 App（Flutter）为主版本，代码在
+> [bitupbitwin/HotPotTimer](https://github.com/bitupbitwin/HotPotTimer)，安装包在
+> [OneNova Lab 下载中心](https://onenovalab.com/downloads/hot-pot-timer) 发布。
+> 本仓库是移植出来的微信小程序版，只在介绍 App 时顺带提及。
+> `project.config.json` 里的 appid 仍是测试号占位，**尚未在微信上架**。
 
 ---
 
